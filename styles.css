@@ -1,0 +1,346 @@
+*{
+    margin: 0;
+    box-sizing: border-box;
+    font-family:Arial, Helvetica, sans-serif ;
+    
+    }
+    header{
+    width: 100%;
+    height: 85px;
+    top: 81px;
+    background-color:black;
+    text-align: center;
+    display: inline-block;
+    position: fixed;
+    z-index: 2;/*layering*/
+    padding: 0;
+    }
+    header img{
+        width: 100%;
+        max-width: 1000px;
+        height: auto;
+        margin-top: -40px;
+    }
+
+    nav{
+        height: 100px;
+        width: 100%;
+        top:0px;
+        text-align: center;
+        display: inline-block;
+        position: fixed;
+        z-index: 2;/*layering*/
+        font-size: 25px;
+
+    }
+    .navbar{
+        position: fixed;
+        top: 0;
+        left: 0;
+        width: 100%;
+        height: 80px;
+        padding: 0 20px;
+        align-items: center;
+        background-color: black;
+        display: flex;
+        box-sizing: border-box;
+        
+
+        }
+    .nav-links{
+        list-style: none;
+        display: flex;
+        align-items: center;
+        gap: 25px;
+        margin: 0;
+        padding: 0;
+        justify-content: center;
+        position: relative;
+        width: 100%;
+        height: 100%;
+        top: 0px;
+        
+    }
+    .nav-links li{
+        display: flex;
+        align-items: center;
+        height: 100%;
+        justify-content: center;
+        font-size: 25px;
+    }
+    .nav-links a{
+        text-decoration: none;
+        color: white;
+        font-weight: bold;
+        padding: 0 px;
+        position: relative;
+    }
+    
+    .logo-item img{
+        height: 65px;
+        position: relative;
+        display: block;
+        
+    }
+    .logo-item img:hover{
+        opacity: 0.8;
+        transition: 0.3s;
+    }
+    .nav a:hover{
+        background-color: white;
+        color: black;
+        border-radius: 12px;
+    }
+    .logo-item a{
+        display: inline-block;
+        padding: 0;
+        height: auto;
+    }
+    li{
+        display: ;
+        font-size: 20px;
+    }
+
+    ul{
+        list-style-type: none;
+        margin: 0;
+        padding:0 ;
+        overflow: hidden; /*text will flow in the container from right to left*/
+        background-color: black;
+        top: 10px;
+    }
+    ul li{
+        float: left;/*everything shifts to left*/
+    }
+    ul li a{
+        display: block;
+        color: white;
+        text-align: center;
+        padding: 15px 30px;
+        text-decoration: none;
+    }
+    ul li a:hover{
+        background-color:  orangered;
+    }
+    main{
+        position: absolute;
+        top: 155px;
+        display: inline-block;
+    }
+    body{
+        background-color:whitesmoke;
+    }
+
+    section{
+        height: 500px;
+        width: 900px;
+        border: 3px ;
+        border-radius: 8px;
+        display: inline-block;
+        background-size: 900px 500px;
+        padding: 0;
+        margin: 10px;
+        font-family:sans-serif;
+        font-size: 15px;
+        text-align: center;
+        color:
+        z-index: 1;
+        
+    }
+
+    table {
+        width: 100%;
+        border-collapse: collapse;
+        color: white;
+        background: #111;
+    }
+    
+    td {
+        padding: 12px;
+        border-bottom: 1px solid gray;
+        text-align: center;
+    }
+    
+    td:first-child {
+        text-align: left;
+        font-weight: bold;
+    }
+    .players-table {
+        width: 100%;
+        border-collapse: collapse;
+        background-color: white !important;
+        color: black !important;
+    }/*AI assisted*/
+    
+    .players-table td {
+        padding: 12px;
+        border-bottom: 1px solid #ccc !important;
+        text-align: center;
+        color: black !important;
+        background-color: white !important;
+    }/*AI assisted*/
+    
+    .players-table td:first-child {
+        text-align: left;
+        font-weight: bold;
+    }
+    
+    .players-table tr:nth-child(even) td {
+        background-color: #f5f5f5 !important;
+    }/*AI assisted*/
+
+    .learn-form {
+        width: 50%;
+        margin: auto;
+        display: flex;
+        flex-direction: column;
+        gap: 15px;
+    }
+    
+    .learn-form input,
+    .learn-form textarea {
+        padding: 12px;
+        border-radius: 8px;
+        border: 1px solid gray;
+        font-size: 16px;
+    }
+    
+    .learn-form textarea {
+        height: 120px;
+    }
+    
+    .learn-form button {
+        padding: 12px;
+        background: black;
+        color: white;
+        border: none;
+        cursor: pointer;
+        border-radius: 8px;
+    }
+    
+    .learn-form button:hover {
+        background: #333;
+    }
+    /*AI assisted*/
+    .rating {
+        display: flex;
+        flex-direction: row-reverse;
+        justify-content: center;
+        gap: 5px;
+    }
+    
+    .rating input {
+        display: none;
+    }
+    
+    .rating label {
+        font-size: 40px;
+        color: gray;
+        cursor: pointer;
+        transition: 0.2s;
+    }
+    
+    .rating input:checked ~ label {
+        color: gold;
+    }
+    
+    .rating label:hover,
+    .rating label:hover ~ label {
+        color: gold;
+    }
+
+    #News{
+        background-image: url("NBA\ News.avif");
+    }
+    #OKC{
+        background-image: url(okcvslakers.jpg);
+        height: 240px;
+        width: 440px;
+        background-size: 440px 240px;
+        border-radius: 5px;
+        border: 8px solid black;
+        margin: 0;
+    }
+    #spurs{
+        background-image: url(Spurs.webp);
+        height: 240px;
+        width: 440px;
+        background-size: 440px 240px;
+        border-radius: 5px;
+        border: 8px solid black;
+        margin: 0;
+    }
+    #NYC{
+        background-image: url(NYC.jpg);
+        height: 240px;
+        width: 440px;
+        background-size: 440px 240px;
+        border-radius: 5px;
+        border: 8px solid black;
+        margin: 0;
+    }
+    #May10th{
+        background-image: url(May10th.png);
+        width: 900px;
+        height: 400px;
+        background-size: 900px 400px;
+    }
+    #May11th{
+        background-image: url(May11th.png);
+        width: 900px;
+        height: 400px;
+        background-size: 900px 400px;
+      
+    }
+    #May13th{
+        background-image: url(May13th.png);
+        width: 900px;
+        height: 400px;
+        background-size: 900px 400px;
+      
+    }
+    #May17th{
+        background-image: url(May17th.png);
+        width: 900px;
+        height: 400px;
+        background-size: 900px 400px;
+      
+    }
+    #Jun5th{
+        background-image: url(Jun5th.png);
+        width: 900px;
+        height: 400px;
+        background-size: 900px 400px;
+      
+    }
+    #Jun10th{
+        background-image: url(Jun10th.png);
+        width: 900px;
+        height: 400px;
+        background-size: 900px 400px;
+      
+    }#Jun16th{
+        background-image: url(Jun16th.png);
+        width: 900px;
+        height: 400px;
+        background-size: 900px 400px;
+      
+    }
+    #Stats{
+        background-image: url(Stats.png);
+        width: 1000px;
+        height: 800px;
+        background-size: 1000px 800px;
+      
+    }
+    #bracket{
+        background-image: url(bracket.png);
+        width: 1000px;
+        height: 800px;
+        background-size: 1000px 800px;
+      
+    }
+    
+    
+
+    
